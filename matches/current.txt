@@ -1255,3 +1255,134 @@
 2026-11-24,Rivalen,Rheko,19,25
 2026-11-25,Regio '72,Olympia '22,21,17
 2026-11-27,DeetosSnel,Fortuna (D),18,24
+2026-11-28,'t Capproen,Twist,12,18
+2026-11-28,ALO,Sporting Trigon,26,20
+2026-11-28,Achilles (A) / AKC,Elko,23,29
+2026-11-28,Albatros,Achilles (H),13,25
+2026-11-28,Amicitia (V),DOT (O),20,22
+2026-11-28,Antilopen,NRC '22,33,27
+2026-11-28,Apollo,Fluks (N),22,12
+2026-11-28,Atlantis,Fiducia,20,19
+2026-11-28,Atlas,ONDO (M),18,17
+2026-11-28,Attila,KVS '17,17,10
+2026-11-28,Avanti (P),KVZ '23,35,31
+2026-11-28,Blauw Wit,HKC (Ha),17,22
+2026-11-28,CSL,Sparta (Zw),32,18
+2026-11-28,DES (De),Fortis,24,22
+2026-11-28,DKOD,Rivalen,11,15
+2026-11-28,DOS Kampen,KVW '22,27,21
+2026-11-28,DOS-WK,Reehorst '45,25,26
+2026-11-28,DSC,Mid Fryslân,17,28
+2026-11-28,DSO (A),DTS (E),13,14
+2026-11-28,DSO (K),ADO,24,19
+2026-11-28,DTL,Spannum,10,17
+2026-11-28,DTS (S) / Harkema,Noveas,16,12
+2026-11-28,Dalto,Unitas,24,27
+2026-11-28,De Corvers,Furore,14,29
+2026-11-28,De Meervogels,Excelsior (D),21,27
+2026-11-28,De Meeuwen,Fiks,22,21
+2026-11-28,De Parabool,De Pein,31,21
+2026-11-28,De Vinken,Haarlem,19,21
+2026-11-28,De Waterpoort,SF Deinum,12,16
+2026-11-28,Devinco,Telstar,21,24
+2026-11-28,Dijkvogels,Aurora / DKV (IJ),24,10
+2026-11-28,Dindoa,KIOS (R),25,21
+2026-11-28,Drachten,Kinea / Udiros,20,20
+2026-11-28,EKVA,Madjoe,25,24
+2026-11-28,ESDO,Koveni,23,9
+2026-11-28,Erasmus,ODO (M),18,18
+2026-11-28,Focus,Seolto,15,17
+2026-11-28,Fortissimo,Revival,18,11
+2026-11-28,HBC (Be),Badhoevedorp,20,12
+2026-11-28,HHV,Leeuwarden,26,21
+2026-11-28,HKC (He),Blauw Zwart,24,21
+2026-11-28,HKV / Ons Eibernest,RWA,35,18
+2026-11-28,Harich,De Wâlden,14,21
+2026-11-28,Helios,Stormvogels (U),14,10
+2026-11-28,Hellas '63,Zwart Wit,22,15
+2026-11-28,Hemur Enge,Rheko,5,38
+2026-11-28,Huizen,Thor (H),15,14
+2026-11-28,IJsselvogels,Good Luck,25,15
+2026-11-28,In Fundo,DTG,16,10
+2026-11-28,KCC,Groen Geel,20,27
+2026-11-28,KCD,SEV (Z),18,12
+2026-11-28,KVA,OVVO,10,9
+2026-11-28,KVZ,Juventa,28,26
+2026-11-28,KZ Danaiden,Velocitas (L),26,22
+2026-11-28,KZ,DVO,28,28
+2026-11-28,Keep Fit '70,Scheldevogels,27,8
+2026-11-28,Kesteren,HKC (U),10,15
+2026-11-28,Kinderdijk,Tilburg,19,19
+2026-11-28,Kleine Sluis,Ados,7,28
+2026-11-28,Korbis,Weidevogels,22,16
+2026-11-28,Lintjo,WWC,18,17
+2026-11-28,Luctor,KVK,23,27
+2026-11-28,MIA,Sporting West,18,15
+2026-11-28,Merwede,Juliana,20,20
+2026-11-28,Movado,DVS '69,18,20
+2026-11-28,NKC '51,Apeldoorn,25,21
+2026-11-28,NKC (N)/Wees Kwiek,Oerterp,19,24
+2026-11-28,Nexus,Olympia (S),26,12
+2026-11-28,Nic,AVO,20,23
+2026-11-28,Nieuwerkerk,TOP (A),29,13
+2026-11-28,Noordenveld,Heerenveen,24,21
+2026-11-28,Nova,Wolderwijd,26,9
+2026-11-28,ODIK,Arena,21,9
+2026-11-28,OEC,VIKO,15,16
+2026-11-28,OJC '98,NKV,18,19
+2026-11-28,OKV,RODA (W),17,18
+2026-11-28,OZC,Zuid '27,11,23
+2026-11-28,Olympia (T),Westergo,15,13
+2026-11-28,Oost Arnhem,GKV (G),25,19
+2026-11-28,Oosterkwartier (H),Paal Centraal,11,19
+2026-11-28,Oranje Zwart (M),SKV (S),25,8
+2026-11-28,Oranje Zwart,Centrum,18,9
+2026-11-28,PKC,DOS '46,21,19
+2026-11-28,PSV,Duko / Wesstar,15,24
+2026-11-28,Pallas '08,MN en W,14,18
+2026-11-28,Phoenix (Z),DKV Victoria,19,20
+2026-11-28,Quick '21 / Vlug en Vaardig (G),It Fean,10,15
+2026-11-28,RDZ,Hebbes,21,8
+2026-11-28,ROG,Flamingo's (B),11,28
+2026-11-28,Rapid (H),GKV,13,15
+2026-11-28,Ready '60,DKB,8,13
+2026-11-28,Reeuwijk,Zaamslag,20,12
+2026-11-28,Ritola,OKO,36,26
+2026-11-28,Rohda (A),Pernix,22,24
+2026-11-28,Rood Wit (W),ASVD,16,24
+2026-11-28,Roreko,TOP (V),17,18
+2026-11-28,Rust Roest (E),Animo (G),15,22
+2026-11-28,SDO (K),Refleks,19,19
+2026-11-28,SDO (S),Elburg,18,17
+2026-11-28,SDO (W),EKC 2000,17,17
+2026-11-28,SkunK,EKCA,16,14
+2026-11-28,Sparta (N),Exakwa,21,27
+2026-11-28,Sparta (Ze),Joure,29,12
+2026-11-28,Spirit (Vo),Die Haghe,24,23
+2026-11-28,Swift (M),Sporting Delta,23,20
+2026-11-28,Swift,BEP,16,21
+2026-11-28,Synergo,SKF,12,23
+2026-11-28,TOGO (G),KOAG,19,18
+2026-11-28,Tempo,Maassluis,23,19
+2026-11-28,Thrianta,IFC '25,20,14
+2026-11-28,Tiel '72,SDO (V),22,22
+2026-11-28,Tjoba,KCR,15,17
+2026-11-28,Trekvogels (R),NIO,30,18
+2026-11-28,Triade,Korbatjo,18,17
+2026-11-28,Tweemaal Zes,KIOS (N),17,19
+2026-11-28,VDDO,Stadskanaal '74,17,12
+2026-11-28,VEO,ONDO (G),15,21
+2026-11-28,VZOD,Dunas,12,13
+2026-11-28,Valto,KVS,23,21
+2026-11-28,Ventura Sport,Gemini,15,9
+2026-11-28,Viking,Nijmegen,28,24
+2026-11-28,Vitesse (Ba),Oranje Wit (D),19,20
+2026-11-28,Vitesse (Be),WSS,17,17
+2026-11-28,Vriendenschaar (B),Blauw Wit (K),20,21
+2026-11-28,WIK '34,Lemmer,23,7
+2026-11-28,WION,Conventus,16,11
+2026-11-28,WK,DWA / Argo,15,22
+2026-11-28,WKS,Wit Blauw,33,26
+2026-11-28,Wageningen,AW.DTV,18,19
+2026-11-28,Woudenberg,Victum,20,26
+2026-11-28,Zwaluwen (Ze),DWS (K),17,18
