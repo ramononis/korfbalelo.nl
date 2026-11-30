@@ -1256,6 +1256,7 @@
 2026-11-25,Regio '72,Olympia '22,21,17
 2026-11-27,DeetosSnel,Fortuna (D),18,24
 2026-11-28,'t Capproen,Twist,12,18
+2026-11-28,ACKC,Vriendenschaar (H),23,20
 2026-11-28,ALO,Sporting Trigon,26,20
 2026-11-28,Achilles (A) / AKC,Elko,23,29
 2026-11-28,Albatros,Achilles (H),13,25
@@ -1386,3 +1387,6 @@
 2026-11-28,Wageningen,AW.DTV,18,19
 2026-11-28,Woudenberg,Victum,20,26
 2026-11-28,Zwaluwen (Ze),DWS (K),17,18
+2026-11-29,Koru,Korwi,10,18
+2026-11-29,LDODK,TOP (S),36,17
+2026-11-29,Moedig Voorwaarts,Vefo,11,9
