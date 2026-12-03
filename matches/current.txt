@@ -1390,3 +1390,6 @@
 2026-11-29,Koru,Korwi,10,18
 2026-11-29,LDODK,TOP (S),36,17
 2026-11-29,Moedig Voorwaarts,Vefo,11,9
+2026-12-02,GKV,Oosterkwartier (H),20,18
+2026-12-02,Roreko,SDO (W),12,10
+2026-12-03,SF Deinum,Lemmer,16,9
