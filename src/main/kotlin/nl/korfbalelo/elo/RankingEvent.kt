@@ -168,12 +168,13 @@ data class MergeEvent(
             it.place = pl
             it.rating = rating
             it.rd = rd
-            it.rv = oldTeams.map { it.rv }.average()
             if (!keepStats) {
                 // AI-assisted: renames/fusions must not inherit only a rating while losing useful team state.
                 val totalGames = oldTeams.sumOf { team -> team.games }
                 val validAverageScores = oldTeams.filter { team -> team.averageScore.isFinite() }
                 it.games = totalGames
+                // AI generated: preserve a rename; new fusions start fresh context history.
+                if (oldTeams.size == 1) it.seasonScoring = oldTeams.single().seasonScoring
                 it.averageScore = when {
                     totalGames > 0 -> oldTeams.sumOf { team -> team.averageScore * team.games } / totalGames
                     validAverageScores.isNotEmpty() -> validAverageScores.map(Team::averageScore).average()
