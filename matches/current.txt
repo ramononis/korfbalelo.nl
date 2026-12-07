@@ -1410,6 +1410,7 @@
 2026-12-05,Blauw Zwart,SDO (S),21,18
 2026-12-05,DES (De),Tilburg,18,25
 2026-12-05,DKB,Attila,5,11
+2026-12-05,DKOD,Rheko,11,15
 2026-12-05,DKV Victoria,Apollo,21,21
 2026-12-05,DLKV,Aladna / De Issel,13,12
 2026-12-05,DOS '46,Dalto,29,15
@@ -1521,3 +1522,7 @@
 2026-12-05,ZKC '19,DOS Kampen,25,22
 2026-12-05,Zaamslag,Vriendenschaar (B),14,22
 2026-12-05,Zwaluwen (Ze),Duko / Wesstar,9,15
+2026-12-06,Fortuna (D),KZ,30,16
+2026-12-06,Koru,Club Brothers,14,11
+2026-12-06,Mid Fryslân,Blauw Wit,28,24
+2026-12-06,Moedig Voorwaarts,KIA,12,8
