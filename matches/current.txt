@@ -1529,3 +1529,4 @@
 2026-12-07,Huizen,Hebbes,28,14
 2026-12-07,SDO (W),Centrum,13,12
 2026-12-08,SEV (Z),SkunK,14,23
+2026-12-10,Blauw Wit (K),Zaamslag,21,12
