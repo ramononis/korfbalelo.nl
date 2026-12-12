@@ -1531,5 +1531,33 @@
 2026-12-08,SEV (Z),SkunK,14,23
 2026-12-10,Blauw Wit (K),Zaamslag,21,12
 2026-12-11,KZ,Unitas,28,17
+2026-12-12,Atlantis,ALO,20,29
+2026-12-12,Attila,OEC,13,11
+2026-12-12,Badhoevedorp,DKV Victoria,14,22
+2026-12-12,Centrum,TOP (V),17,19
+2026-12-12,Conventus,Twist,13,25
+2026-12-12,DTG,SF Deinum,23,11
+2026-12-12,DWA / Argo,WSS,19,14
+2026-12-12,De Vinken,KZ Danaiden,28,18
+2026-12-12,Duko / Wesstar,Arena,29,17
+2026-12-12,EKC 2000,Olympia '22,8,26
+2026-12-12,Erasmus,Triade,26,23
+2026-12-12,Furore,Stormvogels (U),37,8
+2026-12-12,GKV,Paal Centraal,21,15
+2026-12-12,Hebbes,DOS (W),12,18
+2026-12-12,Hemur Enge,KCD,13,33
 2026-12-12,NKV,DKB,16,14
+2026-12-12,Nexus,Ventura Sport,18,17
+2026-12-12,Nijmegen,Animo (G),24,23
+2026-12-12,Nova,OKV,28,10
+2026-12-12,OJC '98,Ready '60,19,9
+2026-12-12,Oosterkwartier (H),Rapid (H),11,23
+2026-12-12,PSV,ODIK,24,27
+2026-12-12,ROG,Drachten,14,30
+2026-12-12,Rivalen,EKCA,8,20
+2026-12-12,SkunK,DKOD,14,13
 2026-12-12,Stadskanaal '74,IFC '25,17,26
+2026-12-12,Trekvogels (R),ACKC,21,15
+2026-12-12,Vitesse (Be),WK,19,12
+2026-12-12,WION,'t Capproen,13,24
+2026-12-12,Zwart Wit,Elburg,12,25
