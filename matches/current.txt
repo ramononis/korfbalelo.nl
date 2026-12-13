@@ -1587,6 +1587,7 @@
 2026-12-12,Hemur Enge,KCD,13,33
 2026-12-12,Hoogkerk,ZKC '19,17,20
 2026-12-12,In Fundo,De Waterpoort,24,10
+2026-12-12,It Fean,WWC,16,18
 2026-12-12,Joure,MN en W,28,15
 2026-12-12,Juliana,KCR,18,24
 2026-12-12,Juventa,Telstar,21,22
@@ -1664,3 +1665,5 @@
 2026-12-12,Woudenberg,Tiel '72,22,21
 2026-12-12,Zuid '27,Zaamslag,17,10
 2026-12-12,Zwart Wit,Elburg,12,25
+2026-12-13,Blauw Wit,Die Haghe,22,17
+2026-12-13,LDODK,Fortuna (D),24,24
