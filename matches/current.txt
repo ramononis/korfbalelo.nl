@@ -1551,6 +1551,7 @@
 2026-12-12,DOT (O),SKF,19,23
 2026-12-12,DSO (A),Kleine Sluis,22,6
 2026-12-12,DTG,SF Deinum,23,11
+2026-12-12,DTL,HHV,15,21
 2026-12-12,DWA / Argo,WSS,19,14
 2026-12-12,DWS (K),HKC (U),15,17
 2026-12-12,De Corvers,Helios,10,20
@@ -1559,7 +1560,9 @@
 2026-12-12,De Meeuwen,KVA,13,18
 2026-12-12,De Pein,KVW '22,21,19
 2026-12-12,De Vinken,KZ Danaiden,28,18
+2026-12-12,De Wâlden,ASVD,13,18
 2026-12-12,DeetosSnel,DOS '46,20,25
+2026-12-12,Dijkvogels,VZOD,21,11
 2026-12-12,Dindoa,Nic,22,20
 2026-12-12,Duko / Wesstar,Arena,29,17
 2026-12-12,EKC 2000,Olympia '22,8,26
@@ -1576,6 +1579,7 @@
 2026-12-12,GKV (G),KVS,20,22
 2026-12-12,GKV,Paal Centraal,21,15
 2026-12-12,Gemini,Olympia (S),12,8
+2026-12-12,Good Luck,DVS '69,13,19
 2026-12-12,Groen Geel,AW.DTV,21,18
 2026-12-12,Haarlem,Velocitas (L),31,17
 2026-12-12,Hebbes,DOS (W),12,18
@@ -1584,6 +1588,7 @@
 2026-12-12,Hoogkerk,ZKC '19,17,20
 2026-12-12,In Fundo,De Waterpoort,24,10
 2026-12-12,Joure,MN en W,28,15
+2026-12-12,Juliana,KCR,18,24
 2026-12-12,Juventa,Telstar,21,22
 2026-12-12,KCC,HKC (Ha),22,26
 2026-12-12,KOAG,ONDO (M),23,17
@@ -1591,10 +1596,12 @@
 2026-12-12,Kesteren,Zwaluwen (Ze),18,12
 2026-12-12,Kinderdijk,Vitesse (Ba),19,18
 2026-12-12,Korbis,HKV / Ons Eibernest,23,14
+2026-12-12,Lintjo,Quick '21 / Vlug en Vaardig (G),18,17
 2026-12-12,Luctor,Focus,18,11
 2026-12-12,MIA,Fortissimo,17,14
 2026-12-12,Melynas,SIOS '61,14,11
 2026-12-12,Movado,IJsselvogels,12,24
+2026-12-12,NKC '51,Antilopen,31,14
 2026-12-12,NKC (N)/Wees Kwiek,DTS (S) / Harkema,14,20
 2026-12-12,NKV,DKB,16,14
 2026-12-12,Nexus,Ventura Sport,18,17
@@ -1603,6 +1610,7 @@
 2026-12-12,Nova,OKV,28,10
 2026-12-12,ODO (M),Korbatjo,22,17
 2026-12-12,OJC '98,Ready '60,19,9
+2026-12-12,OKO,Wit Blauw,22,23
 2026-12-12,ONDO (G),Maassluis,15,14
 2026-12-12,OZC,Reeuwijk,21,19
 2026-12-12,Oerterp,Noveas,18,23
@@ -1637,14 +1645,17 @@
 2026-12-12,TOP (S),DVO,24,28
 2026-12-12,Tempo,VEO,17,23
 2026-12-12,Thor (H),Koveni,12,9
+2026-12-12,Tilburg,Oranje Wit (D),23,26
 2026-12-12,Tjoba,Merwede,26,10
 2026-12-12,Trekvogels (R),ACKC,21,15
 2026-12-12,Tweemaal Zes,Swift,15,22
+2026-12-12,VDDO,Thrianta,15,15
 2026-12-12,VIKO,KVS '17,17,13
 2026-12-12,Victum,SDO (V),25,21
 2026-12-12,Vitesse (Be),WK,19,12
 2026-12-12,Vriendenschaar (B),DSO (K),21,23
 2026-12-12,Vriendenschaar (H),NIO,21,17
+2026-12-12,WIK '34,Olympia (T),10,16
 2026-12-12,WION,'t Capproen,13,24
 2026-12-12,Wageningen,Mid Fryslân,19,23
 2026-12-12,Weidevogels,RWA,16,12
