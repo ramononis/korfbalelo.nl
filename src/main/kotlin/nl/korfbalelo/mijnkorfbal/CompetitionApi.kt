@@ -137,7 +137,7 @@ internal class CompetitionApi(
                 val (_, response, result) = url.httpGet(parameters)
                     .timeout(30_000).timeoutRead(30_000).responseString()
                 if (response.statusCode in 200..299) return result.get()
-                if (attempt < 3 && response.statusCode in listOf(429, 502, 503, 504)) {
+                if (attempt < 3 && response.statusCode in listOf(429, 500, 502, 503, 504)) {
                     val retryAfter = response.headers["Retry-After"].firstOrNull()
                     val delay = retryAfter?.toLongOrNull()?.times(1_000)
                         ?: retryAfter?.let {

@@ -28,7 +28,7 @@ class CompetitionApiTest {
     private lateinit var baseUrl: String
     private var body = ""
     private var status = 200
-    private var rateLimitsRemaining = 0
+    private val transientResponses = ArrayDeque<Int>()
     private val queries = CopyOnWriteArrayList<String>()
 
     @BeforeEach fun startServer() {
@@ -36,11 +36,11 @@ class CompetitionApiTest {
         server.createContext("/competition") { exchange ->
             queries.add(exchange.requestURI.toString())
             val bytes = body.toByteArray()
-            val code = if (rateLimitsRemaining > 0) {
-                rateLimitsRemaining--
+            val transientStatus = transientResponses.removeFirstOrNull()
+            if (transientStatus != null || status == 500) {
                 exchange.responseHeaders.add("Retry-After", "0")
-                429
-            } else status
+            }
+            val code = transientStatus ?: status
             exchange.sendResponseHeaders(code, bytes.size.toLong())
             exchange.responseBody.use { it.write(bytes) }
         }
@@ -53,13 +53,35 @@ class CompetitionApiTest {
 
     @Test fun `rate limit is retried before caching a successful response`() {
         body = PortalFixtures.envelope("[${PortalFixtures.result}]")
-        rateLimitsRemaining = 1
+        transientResponses.add(429)
         assertEquals(13, api().results(103073, "2026-10-10", "2026-10-10").single().toMatch().homeScore)
         assertEquals(2, queries.size)
         assertEquals(1, cache.listFiles()!!.size)
-        rateLimitsRemaining = 4
+        transientResponses.addAll(List(4) { 429 })
         assertFailsWith<IllegalStateException> { api(true).results(1, "2026-10-10", "2026-10-10") }
         assertEquals(1, cache.listFiles()!!.size)
+    }
+
+    // AI generated: reproduce the daily scrape's HTTP 500 on the pools endpoint.
+    @Test fun `server error is retried and an outage preserves the last good cache`() {
+        body = PortalFixtures.envelope(PortalFixtures.pools)
+        transientResponses.add(500)
+        val pools = api(true).pools("district", "sport", "category")
+        assertEquals(103073, pools.poolsData.single().pools.single().refId)
+        assertEquals(2, queries.size)
+        val cached = cache.listFiles()!!.single()
+        val previousBody = cached.readText()
+
+        status = 500
+        body = "Server Error"
+        val error = assertFailsWith<IllegalStateException> {
+            api(true).pools("district", "sport", "category")
+        }
+        assertContains(error.message.orEmpty(), "HTTP 500")
+        assertEquals(6, queries.size)
+        assertEquals(previousBody, cache.listFiles()!!.single().readText())
+        assertEquals(pools, api().pools("district", "sport", "category"))
+        assertEquals(6, queries.size)
     }
 
     @Test fun `pools and standings retain concrete list types and penalties`() {
