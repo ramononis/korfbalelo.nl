@@ -1668,3 +1668,18 @@
 2026-12-13,Blauw Wit,Die Haghe,22,17
 2026-12-13,LDODK,Fortuna (D),24,24
 2026-12-14,Luno,DOS (W),27,13
+2026-12-17,Oosterkwartier (H),Aurora / DKV (IJ),13,16
+2026-12-18,Unitas,LDODK,24,19
+2026-12-19,AW.DTV,Spirit (Vo),16,23
+2026-12-19,DSC,Blauw Wit,22,21
+2026-12-19,DVO,PKC,22,22
+2026-12-19,Dalto,DeetosSnel,23,18
+2026-12-19,Die Haghe,Wageningen,20,18
+2026-12-19,Eymerick,Maastricht,9,8
+2026-12-19,Fortuna (D),TOP (S),27,14
+2026-12-19,HKC (Ha),Groen Geel,26,25
+2026-12-19,Luctor,Seolto,13,17
+2026-12-19,Mid Fryslân,KCC,26,19
+2026-12-19,Tilburg,Fortis,18,26
+2026-12-20,DOS '46,KZ,13,13
+2026-12-22,AW.DTV,Blauw Wit,13,17
