@@ -20,7 +20,7 @@
     "papaparse": "^5.7.2",
     "pinia": "^4.1.1",
     "pinia-plugin-persistedstate": "^4.7.1",
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "vue-mathjax-next": "^0.0.6",
     "vue-router": "^5.7.5"
   },
