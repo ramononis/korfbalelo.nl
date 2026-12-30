@@ -28,6 +28,7 @@
 2026-09-05,De Corvers,RDZ,8,10
 2026-09-05,De Granaet,De Parabool,6,21
 2026-09-05,De Meeuwen,OVVO,14,17
+2026-09-05,De Wâlden,DTL,16,10
 2026-09-05,Die Haghe,Dalto,6,19
 2026-09-05,Drachten,CSL,16,15
 2026-09-05,EKC 2000,Vitesse (Be),13,17
@@ -36,6 +37,7 @@
 2026-09-05,Elburg,Sparta (Zw),15,12
 2026-09-05,Fiducia,BEP,8,12
 2026-09-05,Fiks,De Vinken,25,13
+2026-09-05,Flamingo's (B),KVW '22,15,12
 2026-09-05,Fluks (N),Atlantis,18,11
 2026-09-05,Fortuna (D),KCC,27,12
 2026-09-05,Gemini,Oosterkwartier (H),16,6
@@ -46,6 +48,7 @@
 2026-09-05,Haarlem,Rohda (A),16,14
 2026-09-05,Harich,ASVD,18,20
 2026-09-05,Hebbes,Koveni,12,8
+2026-09-05,Heerenveen,LDODK,12,29
 2026-09-05,Hellas '63,Exakwa,11,17
 2026-09-05,Hoogkerk,Quick '21 / Vlug en Vaardig (G),12,8
 2026-09-05,In Fundo,Joure,15,19
@@ -130,7 +133,9 @@
 2026-09-05,ZKC '19,Kinea / Udiros,14,18
 2026-09-05,Zaamslag,Focus,29,14
 2026-09-05,Zuid '27,Merwede,20,19
+2026-09-06,Mid Fryslân,WKS,20,12
 2026-09-06,Vefo,Koru,12,12
+2026-09-08,LDODK,Mid Fryslân,21,13
 2026-09-10,Elko,HHV,18,29
 2026-09-10,NKV,SkunK,17,10
 2026-09-12,ACKC,Zuid '27,23,8
@@ -155,6 +160,7 @@
 2026-09-12,DOT (O),Oost Arnhem,8,22
 2026-09-12,DSO (K),Vriendenschaar (B),14,13
 2026-09-12,DTG,DTS (S) / Harkema,14,8
+2026-09-12,DTL,Flamingo's (B),11,17
 2026-09-12,DWS (K),HKC (U),13,13
 2026-09-12,Dalto,KVS,27,17
 2026-09-12,De Meervogels,Korbis,14,21
@@ -192,6 +198,7 @@
 2026-09-12,KIOS (N),Haarlem,17,12
 2026-09-12,KVA,Fiks,22,18
 2026-09-12,KVK,Blauw Wit (K),10,6
+2026-09-12,KVW '22,De Wâlden,13,22
 2026-09-12,KVZ,Nijmegen,21,23
 2026-09-12,KZ Danaiden,HKV / Ons Eibernest,9,17
 2026-09-12,KZ,Groen Geel,21,8
@@ -251,6 +258,7 @@
 2026-09-12,Vitesse (Be),DWA / Argo,20,13
 2026-09-12,WION,Twist,9,18
 2026-09-12,WK,WSS,10,14
+2026-09-12,WKS,Heerenveen,22,15
 2026-09-12,Westergo,De Waterpoort,16,5
 2026-09-12,Wit Blauw,Ritola,17,19
 2026-09-12,Zwaluwen (Ze),Rivalen,13,9
@@ -284,6 +292,7 @@
 2026-09-19,DOT (O),Antilopen,21,15
 2026-09-19,DSC,DVO,14,17
 2026-09-19,DSO (K),OZC,11,9
+2026-09-19,DTL,KVW '22,9,10
 2026-09-19,DTS (E),DSO (A),6,12
 2026-09-19,DTS (S) / Harkema,Leeuwarden,14,14
 2026-09-19,DVS '69,Zuid '27,20,10
@@ -293,6 +302,7 @@
 2026-09-19,De Granaet,Wez Handich,14,17
 2026-09-19,De Meervogels,IJsselvogels,18,10
 2026-09-19,De Parabool,IFC '25,19,9
+2026-09-19,De Wâlden,Flamingo's (B),13,8
 2026-09-19,DeetosSnel,Nieuwerkerk,24,13
 2026-09-19,Dijkvogels,Dunas,10,16
 2026-09-19,Dindoa,OVVO,11,13
@@ -313,6 +323,7 @@
 2026-09-19,Haarlem,Swift,10,8
 2026-09-19,Harich,It Fean,15,10
 2026-09-19,Hebbes,Revival,4,10
+2026-09-19,Heerenveen,Mid Fryslân,10,14
 2026-09-19,Huizen,Joure,10,9
 2026-09-19,Juventa,Thrianta,11,9
 2026-09-19,KCC,ONDO (G),19,18
@@ -327,6 +338,7 @@
 2026-09-19,Kinderdijk,KCR,18,6
 2026-09-19,Kinea / Udiros,Amicitia (V),10,11
 2026-09-19,Kleine Sluis,Stormvogels (U),8,10
+2026-09-19,LDODK,WKS,27,10
 2026-09-19,Lemmer,De Waterpoort,7,11
 2026-09-19,Lintjo,Spannum,19,6
 2026-09-19,Maassluis,RWA,16,13
@@ -396,6 +408,7 @@
 2026-09-21,OEC,SkunK,11,10
 2026-09-22,Koveni,Kesteren,10,16
 2026-09-22,MN en W,DTG,13,8
+2026-09-22,Mid Fryslân,LDODK,10,21
 2026-09-22,TOP (S),Die Haghe,17,19
 2026-09-24,Nexus,Olympia (S),19,9
 2026-09-26,ALO,Velocitas (L),17,12
@@ -435,6 +448,7 @@
 2026-09-26,Erasmus,WION,17,16
 2026-09-26,Exakwa,Sparta (Zw),13,13
 2026-09-26,Fiks,Tempo,20,15
+2026-09-26,Flamingo's (B),De Wâlden,17,16
 2026-09-26,Fluks (N),EKVA,17,14
 2026-09-26,Fortis,HKC (Ha),13,18
 2026-09-26,Furore,HBC (Be),12,6
@@ -458,6 +472,7 @@
 2026-09-26,KIOS (N),Rohda (A),9,7
 2026-09-26,KOAG,Trekvogels (R),16,17
 2026-09-26,KVK,TOGO (G),14,22
+2026-09-26,KVW '22,DTL,14,13
 2026-09-26,KVZ,Reehorst '45,13,15
 2026-09-26,Keep Fit '70,Focus,14,9
 2026-09-26,Kesteren,Koveni,12,10
@@ -468,6 +483,7 @@
 2026-09-26,Luno,Fortissimo,17,23
 2026-09-26,MIA,ODIK,17,7
 2026-09-26,Merwede,ACKC,22,7
+2026-09-26,Mid Fryslân,Heerenveen,26,9
 2026-09-26,NKC '51,Wit Blauw,23,17
 2026-09-26,NRC '22,Nijmegen,16,16
 2026-09-26,Nieuwerkerk,DeetosSnel,16,20
@@ -524,6 +540,7 @@
 2026-09-26,Viking,SDO (V),10,10
 2026-09-26,Vitesse (Be),Stadskanaal '74,11,17
 2026-09-26,Vriendenschaar (B),ADO,20,18
+2026-09-26,WKS,LDODK,10,29
 2026-09-26,WSS,WIK '34,17,13
 2026-09-26,WWC,Olympia (T),10,16
 2026-09-26,Wez Handich,De Granaet,17,13
@@ -570,6 +587,7 @@
 2026-10-03,DOT (O),Synergo,9,14
 2026-10-03,DSO (K),ADO,13,14
 2026-10-03,DTG,Leeuwarden,11,12
+2026-10-03,DTL,De Wâlden,10,17
 2026-10-03,DWS (K),Wolderwijd,20,17
 2026-10-03,Dalto,Die Haghe,13,18
 2026-10-03,De Meervogels,Vriendenschaar (H),14,19
@@ -611,6 +629,7 @@
 2026-10-03,KVA,Tempo,21,15
 2026-10-03,KVK,Korbatjo,15,20
 2026-10-03,KVS '17,DKOD,9,14
+2026-10-03,KVW '22,Flamingo's (B),14,11
 2026-10-03,KVZ,NRC '22,16,18
 2026-10-03,KZ,KVZ '23,36,9
 2026-10-03,Keep Fit '70,Luctor,18,21
@@ -618,6 +637,7 @@
 2026-10-03,Kinea / Udiros,ZKC '19,15,13
 2026-10-03,Kleine Sluis,DTS (E),5,17
 2026-10-03,Koveni,Hebbes,12,12
+2026-10-03,LDODK,Heerenveen,22,14
 2026-10-03,Lintjo,Olympia (T),17,14
 2026-10-03,Luno,Rapid (H),18,12
 2026-10-03,MN en W,DTS (S) / Harkema,9,8
@@ -673,6 +693,7 @@
 2026-10-03,Vitesse (Be),EKC 2000,23,14
 2026-10-03,WION,NIO,12,16
 2026-10-03,WK,WIK '34,12,12
+2026-10-03,WKS,Mid Fryslân,14,27
 2026-10-03,Westergo,Lemmer,23,4
 2026-10-03,Wit Blauw,OKO,25,13
 2026-10-03,Zwaluwen (Ze),Rheko,9,10
@@ -712,6 +733,7 @@
 2026-10-10,De Granaet,IFC '25,13,20
 2026-10-10,De Meeuwen,Dindoa,17,14
 2026-10-10,De Waterpoort,Westergo,6,11
+2026-10-10,De Wâlden,KVW '22,15,10
 2026-10-10,Drachten,Noordenveld,18,13
 2026-10-10,EKC 2000,Stadskanaal '74,6,27
 2026-10-10,EKCA,Hemur Enge,26,4
@@ -720,6 +742,7 @@
 2026-10-10,Elburg,Exakwa,8,11
 2026-10-10,Fiducia,Sporting Trigon,13,13
 2026-10-10,Fiks,KVA,13,14
+2026-10-10,Flamingo's (B),DTL,19,15
 2026-10-10,Fluks (N),DKV Victoria,10,10
 2026-10-10,HHV,Elko,27,12
 2026-10-10,HKC (U),DWS (K),13,14
@@ -727,6 +750,7 @@
 2026-10-10,Haarlem,KIOS (N),14,12
 2026-10-10,Harich,De Pein,18,11
 2026-10-10,Hebbes,Kesteren,12,12
+2026-10-10,Heerenveen,WKS,13,19
 2026-10-10,Hellas '63,Sparta (Zw),8,26
 2026-10-10,Hoogkerk,ROG,16,9
 2026-10-10,It Fean,ASVD,14,17
